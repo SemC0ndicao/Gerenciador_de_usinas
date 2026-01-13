@@ -18,4 +18,4 @@ Projeto desenvolvido para gerenciar usinas, permitindo o cadastro, consulta e or
 1. Importe o projeto na IDE de escolha 
 2. Compile e execute a aplicação  
 
-Projeto com fins acadêmicos e de aprendizado.
+Projeto com fins acadêmicos e de aprendizado criado integralmente por Vitor Evangelista.
